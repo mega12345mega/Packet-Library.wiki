@@ -2,7 +2,7 @@ To create a server, just instantiate a server object:
 
 `new Server(ConnectHandler connectHandler, PacketHandler packetHandler, int port)`
 
-`Server` extends `Connection`, so use the same methods as `Connection` to send messages.
+When a `Client` connects to a `Server` the `connectHandler.handleConnection(ServerConnection connection)` method is called.
 
 To set a timeout on packet replies, modify the static timeout variable:
 
